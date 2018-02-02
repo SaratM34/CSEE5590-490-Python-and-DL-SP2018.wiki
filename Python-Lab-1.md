@@ -67,6 +67,7 @@
 In this code first I am checking condition for length of the password if condition not satisfied we go to else block ask user to enter password again. then I am checking for symbols if not ask user to enter again; after that I am checking for atleast one lowercase and uppercase letter else asking user to re-enter password; later I am checking for atleast one number else asking user to re-enter the password; finally if all the conditions are satisfies saving the password.
 
 * **Q2)**
+
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%201/Documentation/q2snipp1.PNG)
 
 In this block I am printing the middle word of the sentence by indexing the list at the middle by taking half of the length of the list by len(list)//2.
