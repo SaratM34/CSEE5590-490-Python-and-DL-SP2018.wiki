@@ -24,20 +24,20 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q1.PNG)
 
-**2) With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: 
-a)Display contact by name <br />
+**2) With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following:** 
+**a) Display contact by name** <br />
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q2-1.PNG)
 
-b)Display contact by number <br />
+**b) Display contact by number** <br />
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q2-2.PNG)
 
-c)Edit contact by name <br />
+**c) Edit contact by name** <br />
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q2-3.PNG)
 
-d)Exit** 
+***d) Exit** 
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q2-4.PNG)
 
