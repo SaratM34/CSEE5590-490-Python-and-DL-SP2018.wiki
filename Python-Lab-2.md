@@ -37,7 +37,7 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q2-3.PNG)
 
-***d) Exit** 
+**d) Exit** 
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q2-4.PNG)
 
