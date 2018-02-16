@@ -65,7 +65,9 @@ In this program initially I have created a dictionary with keys as book name and
 
 * **Q2)**
 
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q2code1.PNG)
 
+In this code we are first creating a list of contacts as dictionaries with keys name, age and email. For the first case we are taking name as input from the user to print the respective contact of the user and we are taking the name searching for each contact the corresponding name and printing the contact if it matches. For the second case we are fetching the contact of the user by the number we are doing the same comparisons. For the third case we are taking contact from the user printing the contact and asking user to give a number to edit the corresponding contact number of the user. Finally, we have exit condition to come out of the loop.
 
 * **Q3)**
 
