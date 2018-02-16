@@ -43,11 +43,58 @@
 
 **3) Student Enrollment System**
 
-![]()
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code1.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code2.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code3.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code4PNG.PNG)
 
 **4) Using Numpy create random vector of size 15 having only Integers in the range 0 -20. Write a program to find the most frequent item/value in the vector list.**
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q4.PNG)
+
+### Explanation using code snippets
+
+* **Q1)**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q1.PNG)
+
+In this program initially I have created a dictionary with keys as book name and values as their respective values. In the next two lines of the code I am asking user to input the range of prices. After that a for loop to loop over the keys in the dictionary and comparing their prices and printing the books within the price range specified by the user.
+
+* **Q2)**
+
+
+
+* **Q3)**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code1.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code2.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code3.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code4PNG.PNG)
+
+
+* **Q4)**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q4.PNG)
+
+In this program we are first importing numpy package later we are creating an random int array with size 15 and numbers must be between 0-15. After that I am printing the generated array and counting the repeated elements using bincount and after that using argmax function on the bincount output. Then printing the most frequent element in the array.
+
+### Deployment
+* Written python code in Pycharm ide
+* Imported few modules like Numpy
+* Ran the programs from ide and produced output in the console
+
+### Limitations
+
+
+### References
+* https://www.stackoverflow.com
+* http://www.numpy.org/
 
 
 
