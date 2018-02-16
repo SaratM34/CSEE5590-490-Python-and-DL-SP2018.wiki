@@ -3,18 +3,20 @@
 **Email:** smyx4@mail.umkc.edu<br />
 
 **Objective:**
-* Python Program for Validating a Password
-* Python function to print middle, longest word and to reverse a sentence
-* Python program to find triplets that have sum zero
-* Python program to find students attending both python and web class and students not common in both cases
+* Finding the books from the dictionary in the range given by user. 
+* Display contact by name, Display contact by number, Edit contact by name, Exit 
+* Student Enrollment System
+* Finding the most frequent item/value in the vector list.
 
 **Features**
-* Restricting users to use secure passwords
-* Users can easily reversing sentence, finding longest and middle words with ease
-* Users can easily find triplets that sums to zero
-* Teachers or School can easliy find students common not common in different classes
+* Finding the books user can buy within specified range given by user
+* User can get a contact by name, number or email
+* Student enrollment system
+* User's can find most frequent element from the array
 
 **Configuration:**
 * Pycharm <br />
 * Python 3.6.1 <br />
 * Numpy
+
+### Screenshots
