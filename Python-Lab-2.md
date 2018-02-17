@@ -51,6 +51,8 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code4PNG.PNG)
 
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3output.PNG)
+
 **4) Using Numpy create random vector of size 15 having only Integers in the range 0 -20. Write a program to find the most frequent item/value in the vector list.**
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q4.PNG)
@@ -79,6 +81,10 @@ In this code we are first creating a list of contacts as dictionaries with keys 
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code222.PNG)
 
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3output.PNG)
+
+In this program I have declared 6 classes as shown in the above screenshots and every class is declared with an __init__ constructor and self keyword. Each class I have declared atleast two methods so that the objects can access the methods. In the above program we can see that I have used inheritance where student class inherits system class and so on. I have also used multiple inheritance in the grad class which inherits both system and student. I have also used "super" twice in two classes. I have also declared a private data member "__idnum" which can only be accessed by the student class. Also I have created instances of all classes as shown in the last screenshot.
+
 
 * **Q4)**
 
@@ -93,6 +99,7 @@ In this program we are first importing numpy package later we are creating an ra
 
 ### Limitations
 
+* None
 
 ### References
 * https://www.stackoverflow.com
