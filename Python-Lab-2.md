@@ -99,7 +99,7 @@ In this program we are first importing numpy package later we are creating an ra
 
 ### Limitations
 
-* None
+* Student Enrollment system can be extended with more features
 
 ### References
 * https://www.stackoverflow.com
