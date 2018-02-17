@@ -71,13 +71,13 @@ In this code we are first creating a list of contacts as dictionaries with keys 
 
 * **Q3)**
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code1.PNG)
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code12.PNG)
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code2.PNG)
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code22.PNG)
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code3.PNG)
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code32.PNG)
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code4PNG.PNG)
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%202/Documentation/q3code222.PNG)
 
 
 * **Q4)**
