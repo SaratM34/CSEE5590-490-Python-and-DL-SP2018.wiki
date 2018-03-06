@@ -4,7 +4,7 @@
 
 **Objective:**
 * Perform LDA on a dataset and compare it with Logistic Regression
-* Perform svm on chosen dataset using linear and rbf kernel and compare the accuracies if any
+* Perform SVM on chosen dataset using linear and rbf kernel and compare the accuracies if any
 * Perform NLP tasks on a text file by tokenizing, lemmatization, ngrams
 * Report summary on KNN Algorithm and what happens if we change K
 
