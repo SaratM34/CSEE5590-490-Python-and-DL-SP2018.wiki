@@ -37,14 +37,40 @@
 
 **3) Apply Lemmatization, Tokenization, Bigram on given text file using NLTK**
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/nltkout.PNG)
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/nltkoutexpla.png)
 
 **4) Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. Provide a good justification about the changes of the accuracy when we change the amount of K.**
 
 * **K=1**
+
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn1.PNG)
 
 * **K=50**
+
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn50.PNG)
 
 ### Explanation of code with screenshots
+
+* **1) Q1 - LDA**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/ldacode.PNG)
+
+* **2) Q2 - SVM**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmlinearcode.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmrbfcode.PNG)
+
+* **3) Q3 - NLP**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/nltkp1.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/nltkp2.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/nltkoutexpla.png)
+
+* **4) Q4 - KNN**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn1.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn50.PNG)
