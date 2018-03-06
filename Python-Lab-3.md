@@ -55,13 +55,15 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/ldacode.PNG)
 
-* In this program I have applied LDA on digits dataset. Given a set of features classifier has to recognize the class of the features from (0-9). This is an multi-class classification problem with 10 classes. We cannot use logistic regression here as logistic regression is good for only binary classification i.e if it has only two classes and it gives binary output i.e 0 or 1 based on the features. Logistic Regression uses sigmoid activation function at the output so the output is restricted between 0 and 1. Linear Discriminant Analysis is good for multi-class classification problems.
+* In this program I have applied LDA on digits dataset. Given a set of features classifier has to recognize the class of the features from (0-9). This is an multi-class classification problem with 10 classes. We cannot use logistic regression here as logistic regression is good for only binary classification and good for linearly separable data i.e if it has only two classes and it gives binary output i.e 0 or 1 based on the features. Logistic Regression uses sigmoid activation function at the output so the output is restricted between 0 and 1. Linear Discriminant Analysis is good for multi-class classification problems. Even if the data is non linear.
 
 * **2) Q2 - SVM**
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmlinearcode.PNG)
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmrbfcode.PNG)
+
+* In this problem I have used iris dataset for classification. Iris dataset is an three class classification problem and it is a linearly separable data. In the first part of this problem I have used "linear" kernel and got an accuracy of 100%. Also in the second part I have used "rbf" kernel which also resulted in an 100% accuracy. In this case the data is not highly non linear so the accuracy doesn't changed if the data is highly non-linear rbf kernel outperforms the linear kernel. So the rbf kernel produces a highly non-linear boundary. So it is good for data that is not linearly separable.
 
 * **3) Q3 - NLP**
 
@@ -71,11 +73,15 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/nltkoutexpla.png)
 
+* In this problem I have used a sample text file and applied NLP tasks on the text file using NLTK package. In the first part I have tokenized the sentence using sentence_tokenize function and in the second part I have used word_tokenize words in a given sentence. In the third part i have used ngrams to split the file into bigrams and after that I have count the frequency of the bigrams and concatenated sentences that has the given bigrams.
+
 * **4) Q4 - KNN**
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn1.PNG)
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn50.PNG)
+
+* In this problem I have used KNN Algorithm. KNN Algorithm is good for any type of classification problem because of it predictive power and easy output interpretation. How KNN works is that it has a parameter K. If k is 3 it draws circle around the point such that exactly three points are in the circle and then it takes the majority vote and assigns to the class that has the majority. When k is 1 the point itself is the one that fits in the circle so accuracy will be always 100% if the k is very high like 50 then it almost surrounds every possible datapoints and tend to less accuracy. So best value of K can be found out by using validation set.
 
 
 ### Deployment
