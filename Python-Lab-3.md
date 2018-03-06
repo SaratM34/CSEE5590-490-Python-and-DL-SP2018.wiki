@@ -74,3 +74,18 @@
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn1.PNG)
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn50.PNG)
+
+
+### Deployment
+
+* Written python code in Pycharm ide
+* Imported few modules like sklearn, NLTK
+* Ran the programs from ide and produced output in the console
+
+
+### Limitations:
+* Restricted to few datasets
+
+### References:
+* https://www.stackoverflow.com
+
