@@ -20,3 +20,31 @@
 * NLTK <br />
 
 ### Screenshots
+
+**1) Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination with Linear Discriminant Analysis.**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/lda.PNG)
+
+**2) Implement Support Vector Machine classification using linear and rbf kernels and report their accuracies**
+
+* **Linear Kernel**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmlinear.PNG)
+
+* **RBF Kernel**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmrbf.PNG)
+
+**3) Apply Lemmatization, Tokenization, Bigram on given text file using NLTK**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/nltkout.PNG)
+
+**4) Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. Provide a good justification about the changes of the accuracy when we change the amount of K.**
+
+* **K=1**
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn1.PNG)
+
+* **K=50**
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/knn50.PNG)
+
+### Explanation of code with screenshots
