@@ -23,17 +23,23 @@
 
 **1) Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination with Linear Discriminant Analysis.**
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/lda.PNG)
+* Linear Discriminant Analysis
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/ldapred.PNG)
+
+* Logistic Regression
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/logistic.PNG)
 
 **2) Implement Support Vector Machine classification using linear and rbf kernels and report their accuracies**
 
 * **Linear Kernel**
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmlinear.PNG)
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svlinerapred.PNG)
 
 * **RBF Kernel**
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svmrbf.PNG)
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/svrbfpred.PNG)
 
 **3) Apply Lemmatization, Tokenization, Bigram on given text file using NLTK**
 
