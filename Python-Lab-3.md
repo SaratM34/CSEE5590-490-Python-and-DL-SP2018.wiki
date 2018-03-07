@@ -61,7 +61,13 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/ldacode.PNG)
 
-* In this program I have applied LDA on digits dataset. Given a set of features classifier has to recognize the class of the features from (0-9). This is an multi-class classification problem with 10 classes. We cannot use logistic regression here as logistic regression is good for only binary classification and good for linearly separable data i.e if it has only two classes and it gives binary output i.e 0 or 1 based on the features. Logistic Regression uses sigmoid activation function at the output so the output is restricted between 0 and 1. Linear Discriminant Analysis is good for multi-class classification problems. Even if the data is non linear.
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/ldapred.PNG)
+
+* Logistic Regression
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Python%20Lab%20Assignment%203/Documentation/logistic.PNG)
+
+* In this program I have applied LDA on digits dataset. Given a set of features classifier has to recognize the class of the features from (0-9). This is an multi-class classification problem with 10 classes. We cannot use logistic regression here as logistic regression is good for only binary classification and good for linearly separable data i.e if it has only two classes and it gives binary output i.e 0 or 1 based on the features. Logistic Regression uses sigmoid activation function at the output so the output is restricted between 0 and 1. Linear Discriminant Analysis is good for multi-class classification problems. Even if the data is non linear. But in the above case we can see that the logistic regression has greater accuracy when compared to LDA because sklearn converts the logistic regression into multi class logistic regression when it see multi class labels but the basic logistic regression is an binary classifier which is good for bunary classes.
 
 * **2) Q2 - SVM**
 
