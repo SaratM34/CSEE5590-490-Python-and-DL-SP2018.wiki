@@ -60,14 +60,6 @@
 * **1) Q1 - LDA**
 
 ```
-# Importing required modules and datasets from sklearn
-
-from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
-from sklearn.linear_model import LogisticRegression
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import accuracy_score
-from sklearn.datasets import load_digits
-
 # initializing digit function
 digitdata = load_digits()
 # retrieving data
@@ -96,13 +88,6 @@ print(ypred)
 * Linear Kernel
 
 ```
-
-# importing required packages and modules
-from sklearn.svm import SVC
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import accuracy_score
-from sklearn.datasets import load_iris
-
 # loading iris dataset
 iris = load_iris()
 # loading the features
@@ -127,11 +112,6 @@ print(ypred)
 
 * RBF Kernel
 ```
-# importing required packages and modules
-from sklearn.svm import SVC
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import accuracy_score
-from sklearn.datasets import load_iris
 
 # loading iris dataset
 iris = load_iris()
@@ -222,12 +202,6 @@ with open('001.txt') as f:
 * **4) Q4 - KNN**
 
 ```
-
-# importing necessary packages and modules
-from sklearn import neighbors, datasets
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import accuracy_score
-
 # loading iris dataset
 iris = datasets.load_iris()
 
