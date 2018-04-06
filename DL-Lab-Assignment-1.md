@@ -196,3 +196,17 @@ else:
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/tensorboard.PNG)
 
+### Deployment
+* Built using Tensorflow
+* Deployed using jupyter notebook
+
+### Limitations
+
+* Model can be made more complex and more robust using neural networks 
+
+### References
+* https://stackoverflow.com
+* https://tensorflow.org
+
+
+
