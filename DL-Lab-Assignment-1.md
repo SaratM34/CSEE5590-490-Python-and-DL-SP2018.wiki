@@ -73,7 +73,7 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/tensorboard.PNG)
 
-### Evaluation and Discussion
+## Evaluation and Discussion
 **Importing Packages**
 
 Importing necessary required by the model. Tensorflow to build the model and train it. lr_utils is an function i.e used to load the dataset. The dataset has cat images and other non cat images with cats labelled "1" and non-cats labelled as "0". Numpy to reshape the data to required format. Matplotlib for plotting.
