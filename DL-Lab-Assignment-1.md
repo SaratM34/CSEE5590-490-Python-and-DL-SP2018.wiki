@@ -139,10 +139,15 @@ with tf.Session() as sess:
         # Printing cost for every 10 epochs
         if i%100==0:
             print("Cost in Epoch-"+ str(i)+": "+str(cost))
+    
     # Closing writer
     writer.close()
     # Saving the trained parameters
-    parameters = sess.run(W)
+    parameters = sess.run(W,b)
+    
+# Printing accuracy
+y_pred = predict(train_x,parameters)
+print("train accuracy: {} %".format(100 - np.mean(np.abs(y_pred - train_set_y_orig)) * 100))
 ```
 
 **Predict function to predict given image**
