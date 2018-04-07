@@ -7,16 +7,29 @@
 * Show the graph using tensorboard
 * Change the hyperparameters and compare the results
 
-**Features**
-* Predict using Logistic Regression
-* Visualize the graph
+**Approaches/Methods**
+* Implementing Logistic Regression using Tensorflow
+* Visualize the graph using tensorboard
 * Ability to change hyperparameters
+
+**Workflow**
+* Loaded the dataset
+* Preprocessing dataset
+* Initializing paramters
+* Defining loss and optimization function
+* Initiating session graph and performing training
 
 **Configuration:**
 * Pycharm <br />
 * Jupyter Notebook <br />
 * Python 3.6.1 <br />
 * TensorFlow <br />
+
+**Datasets**
+* Cat images dataset contains cat images and non cat images. Our goal to predict whether given image is cat or not-cat.
+
+**Parameters**
+* Randomly initialized parameters of required shape using tf.random_normal() and initialized biases to zero
 
 ### Screenshots
 
@@ -60,8 +73,7 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/tensorboard.PNG)
 
-### Explanation with code snippets
-
+### Evaluation and Discussion
 **Importing Packages**
 
 Importing necessary required by the model. Tensorflow to build the model and train it. lr_utils is an function i.e used to load the dataset. The dataset has cat images and other non cat images with cats labelled "1" and non-cats labelled as "0". Numpy to reshape the data to required format. Matplotlib for plotting.
@@ -211,13 +223,8 @@ For the hyperparameter tuning I have used tuned the learning rate (How fast we t
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/tensorboard.PNG)
 
-### Deployment
-* Built using Tensorflow
-* Deployed using jupyter notebook
-
-### Limitations
-
-* Model can be made more complex and more robust using neural networks 
+### Conclusion
+Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only logistic regression here, the accuracy of the model and complexity of the model can be increased if we use neural networks.
 
 ### References
 * https://stackoverflow.com
