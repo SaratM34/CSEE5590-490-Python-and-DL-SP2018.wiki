@@ -50,6 +50,12 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/dogpredict.PNG)
 
+**Hyperparameter Tuning(Learning rate)**
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/lr60.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/lr65.PNG)
+
 **Tensorboard**
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/tensorboard.PNG)
@@ -197,6 +203,10 @@ else:
 
 ```
 
+**Hyperparameter Tuning**
+
+For the hyperparameter tuning I have used tuned the learning rate (How fast we take steps in gradient descent) by trying upto three different learning. First I have considered learning rate of 0.0001 I got an accuracy of 56%. Later I have changed the learning rate to 0.001 then I got an accuracy of 60% and after that I have increased learning rate to 0.006 I received an accuracy of 65%. Increasing the learning rate to some other may increase the accuracy to some extent but increasing learning rate too high will result in divergence of gradient descent and accuracy will decrease.
+
 **Tensorboard**
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%201/Documentation/tensorboard.PNG)
@@ -212,6 +222,3 @@ else:
 ### References
 * https://stackoverflow.com
 * https://tensorflow.org
-
-
-
