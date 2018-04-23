@@ -3,12 +3,12 @@
 **Email:** smyx4@mail.umkc.edu<br />
 
 **Objective:**
-* Perform Logistic Regression using Tensorflow
+* Perform Text Classification with CNN using Tensorflow
 * Show the graph using tensorboard
 * Change the hyperparameters and compare the results
 
 **Approaches/Methods**
-* Implementing Logistic Regression using Tensorflow
+* Implementing CNN using Tensorflow
 * Visualize the graph using tensorboard
 * Ability to change hyperparameters
 
@@ -26,7 +26,7 @@
 * TensorFlow <br />
 
 **Datasets**
-* Cat images dataset contains cat images and non cat images. Our goal to predict whether given image is cat or not-cat.
+* Dataset Used is consumer complaints dataset which has total of 11 classes.
 
 **Parameters**
 * Randomly initialized parameters of required shape using tf.random_normal() and initialized biases to zero
@@ -37,7 +37,7 @@
 
 
 ### Conclusion
-Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only logistic regression here, the accuracy of the model and complexity of the model can be increased if we use neural networks.
+Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only CNN here, the accuracy of the model and complexity of the model can be increased if we use RNN's, LSTM's.
 
 ### References
 * https://stackoverflow.com
