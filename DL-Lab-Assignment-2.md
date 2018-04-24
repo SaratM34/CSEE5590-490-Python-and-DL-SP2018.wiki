@@ -62,9 +62,9 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/acc82.PNG)
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/acc85.PNG)
-
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/hyp2.PNG)
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/acc85.PNG)
 
 **Tensorboard**
 
@@ -117,19 +117,19 @@ tf.flags.DEFINE_integer("num_check", 5, "check")
 
 ```python
 
-def train_step(x_batch, y_batch):
+def model_train(x_batch, y_batch):
 
             feed_dict = {
               cnn.input_x: x_batch,
               cnn.input_y: y_batch,
               cnn.dropout_keep_prob: FLAGS.keep_prob
             }
-            _, step, summaries, loss, accuracy = sess.run(
+            _, step, summ, l, acc = sess.run(
                 [train_op, global_step, train_summary_op, cnn.loss, cnn.accuracy],
                 feed_dict)
             time_str = datetime.datetime.now().isoformat()
             print("{}: step {}, loss {:g}, acc {:g}".format(time_str, step, loss, accuracy))
-            train_summary_writer.add_summary(summaries, step)
+            train_summary_writer.add_summary(summ, step)
 ```
 
 **Changing Hyperparameters**
