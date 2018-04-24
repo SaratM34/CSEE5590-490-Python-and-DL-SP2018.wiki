@@ -87,7 +87,50 @@ from text_cnn import TextCNN
 from tensorflow.contrib import learn
 ```
 
+**Loading Data and Parameters**
+
+```python
+
+# Data loading params
+tf.flags.DEFINE_float("dev_split", .2, "dev")
+tf.flags.DEFINE_string("traindata", "./data/traindata", "Data source for the training data.")
+tf.flags.DEFINE_string("testdata", "./data/testdata", "Data source for the testing data.")
+
+# Model Hyperparameters
+tf.flags.DEFINE_integer("embedding_dim", 128, "dimensions")
+tf.flags.DEFINE_string("filter_sizes", "3,4,5", "filters size")
+tf.flags.DEFINE_integer("num_filters", 128, "number of filters")
+tf.flags.DEFINE_float("keep_prob", 0.5, "keep_proba")
+tf.flags.DEFINE_float("l2", 0.0, "L2")
+
+# Training parameters
+tf.flags.DEFINE_integer("batch_size", 32, "Batch")
+tf.flags.DEFINE_integer("num_epochs", 40, "iterations")
+tf.flags.DEFINE_integer("eval", 100, "100 iters")
+tf.flags.DEFINE_integer("check", 100, "sve")
+tf.flags.DEFINE_integer("num_check", 5, "check")
+
+```
+
+
 **Training**
+
+```python
+
+def train_step(x_batch, y_batch):
+
+            feed_dict = {
+              cnn.input_x: x_batch,
+              cnn.input_y: y_batch,
+              cnn.dropout_keep_prob: FLAGS.keep_prob
+            }
+            _, step, summaries, loss, accuracy = sess.run(
+                [train_op, global_step, train_summary_op, cnn.loss, cnn.accuracy],
+                feed_dict)
+            time_str = datetime.datetime.now().isoformat()
+            print("{}: step {}, loss {:g}, acc {:g}".format(time_str, step, loss, accuracy))
+            train_summary_writer.add_summary(summaries, step)
+```
 
 **Changing Hyperparameters**
 
@@ -111,6 +154,10 @@ Batch_size: 64<br>
 Num_Epochs: 20<br>
 Accuracy: 85<br>
 
+**Tensorboard**
+Below is the graph displayed in tensorboard
+
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/tensorboard.PNG)
 
 ### Conclusion
 Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only CNN here, the accuracy of the model and complexity of the model can be increased if we use RNN's, LSTM's.
