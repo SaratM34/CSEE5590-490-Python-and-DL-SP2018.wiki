@@ -15,6 +15,8 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/ICP%207/Documentation/simpleop.PNG)
 
+This is a simple version of cartpole game without using DQN. In this program I have used gym module to import the cartpole game and used the in built functions of the gym module to train the model for 20 epochs and present the output.
+
 **Q2) Try the same code with another game like MountainCar-v0(how the scores change? You should be able to analysis the score)**
 
 * **Cartpole Game**
@@ -34,3 +36,9 @@
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/ICP%207/Documentation/mntout.PNG)
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/ICP%207/Documentation/mntcar.PNG)
+
+
+**Summary**
+
+
+
