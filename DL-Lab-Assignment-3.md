@@ -4,11 +4,14 @@
 
 **Objective:**
 * Perform Text Classification with CNN using Tensorflow
+* Perform Text Classification with RNN using Tensorflow
+* Perform Text Classification with LSTM using Tensorflow
 * Show the graph using tensorboard
-* Change the hyperparameters and compare the results
 
 **Approaches/Methods**
 * Implementing CNN using Tensorflow
+* Implementing RNN using Tensorflow
+* Implementing LSTM using Tensorflow
 * Visualize the graph using tensorboard
 * Ability to change hyperparameters
 
@@ -160,7 +163,7 @@ Below is the graph displayed in tensorboard
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/tensorboard.PNG)
 
 ### Conclusion
-Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only CNN here, the accuracy of the model and complexity of the model can be increased if we use RNN's, LSTM's.
+Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only CNN here, but the accuracy of the model and complexity of the model is increased when I used RNN's, LSTM's.
 
 ### References
 * https://stackoverflow.com
