@@ -1,6 +1,19 @@
+## Team 16
+
+**Member 1:**<br>
 **Name:** Sri Sai Sarat Chandra Varma Mudunuri<br />
 **ClassID:** 29<br />
 **Email:** smyx4@mail.umkc.edu<br />
+
+**Member 2:**<br>
+**Name:** Saketh Garuda<br />
+**ClassID:** 16<br />
+**Email:** sg7kf@mail.umkc.edu<br />
+
+**Member 3:**<br>
+**Name:** Vania Todorova <br />
+**ClassID:** 49<br />
+**Email:** vjt8t2@mail.umkc.edu<br />
 
 
 **Objective**<br>
