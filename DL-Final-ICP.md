@@ -40,5 +40,8 @@ This is a simple version of cartpole game without using DQN. In this program I h
 
 **Summary**
 
+In the case of cart pole game the scores were fluctuating as the model trying to balance the pole on the car and the score gradually decreases if it finds the correct balance also the value of e is decreasing. In the case of mountain car the score value doesn't change as the car doesn't need to balance anything it just needs to move forward in one direction but we can see that the value of e is decreased.
+
+
 
 
