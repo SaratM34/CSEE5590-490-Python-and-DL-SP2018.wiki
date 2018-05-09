@@ -62,11 +62,6 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/acc87.PNG)
 
-
-**Tensorboard**
-
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/tensorboard.PNG)
-
 ### Text Classification using RNN
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%203/Documentation/rnnblock.PNG)
