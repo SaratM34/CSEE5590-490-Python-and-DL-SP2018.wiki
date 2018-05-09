@@ -67,6 +67,11 @@
 
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/tensorboard.PNG)
 
+### Text Classification using RNN
+
+
+### Text Classification using LSTM
+
 ### Evaluation and Discussion
 
 **Importing packages**
