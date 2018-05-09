@@ -69,9 +69,15 @@
 
 ### Text Classification using RNN
 
+![]()
 
+![]()
 
 ### Text Classification using LSTM
+
+![]()
+
+![]()
 
 ### Evaluation and Discussion
 
@@ -177,6 +183,8 @@ pred = LSTM(x, weights, biases)
 ```
 
 ### Comparision across CNN, RNN, LSTM
+
+As RNN's and LSTM's are naturally good for training data sequence data. We can clearly see from the accuracy results that the RNN and LSTM performed well when compared to the CNN. When comparing across the RNN and LSTM we see that LSTM performed well as LSTM are good for capturing long range dependencies and the advantage of having memory cell for the LSTM's clearly states that it will perform better than all other models.
 
 ### Conclusion
 Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only CNN here, but the accuracy of the model and complexity of the model is increased when I used RNN's, LSTM's.
