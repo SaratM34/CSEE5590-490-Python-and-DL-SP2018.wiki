@@ -29,7 +29,7 @@
 * TensorFlow <br />
 
 **Datasets**
-* Dataset Used is consumer complaints dataset which has total of 11 classes.
+* Dataset Used is consumer complaints dataset which has total of 11 classes. I have used this dataset to train CNN, RNN and an LSTM.
 
 **Parameters**<br>
 "num_epochs": 10 <br>
@@ -68,6 +68,7 @@
 ![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/tensorboard.PNG)
 
 ### Text Classification using RNN
+
 
 
 ### Text Classification using LSTM
@@ -134,32 +135,48 @@ def model_train(x_batch, y_batch):
             train_summary_writer.add_summary(summ, step)
 ```
 
-**Changing Hyperparameters**
+### Text Classification with RNN
 
-I have changed the hyperparameters, epoch num and batch size and compared the accuracy and loss. When I increased the batch_size and decreased the epoch num the loss increased and the accuracy is decreased. When I decreased the batch_size and increased the epoch num an decreased the batch size the accuracy increased and the loss decreased. From this I conclude that the using a lesser batch size and higher epoch can increase the accuracy.
+```python
+def RNN(x, weights, biases):
+    # reshape to [1, n_input]
+    x = tf.reshape(x, [-1, n_input])
 
-**1)**
+    # Generate a n_input-element sequence of inputs
+    # (eg. [had] [a] [general] -> [20] [6] [33])
+    x = tf.split(x, n_input, 1)
 
-Batch_size: 32<br>
-Num_Epochs: 40<br>
-Accuracy: 87<br>
 
-**2)**
+    rnn_cell = rnn.MultiRNNCell([rnn.BasicRNNCell(n_hidden),rnn.BasicRNNCell(n_hidden)])
 
-Batch_size: 128<br>
-Num_Epochs: 10<br>
-Accuracy: 82<br>
+    outputs, states = rnn.static_rnn(rnn_cell, x, dtype=tf.float32)
+    return tf.matmul(outputs[-1], weights['out']) + biases['out']
 
-**3)**
 
-Batch_size: 64<br>
-Num_Epochs: 20<br>
-Accuracy: 85<br>
+pred = RNN(x, weights, biases)
 
-**Tensorboard**
-Below is the graph displayed in tensorboard
+```
 
-![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%202/Documentation/tensorboard.PNG)
+### Text Classification with LSTM
+
+```python
+def LSTM(x, weights, biases):
+
+    x = tf.reshape(x, [-1, n_input])
+
+    x = tf.split(x, n_input, 1)
+
+
+    rnn_cell = rnn.MultiLSTMCell([rnn.BasicLSTMCell(n_hidden),rnn.BasicLSTMCell(n_hidden)])
+
+    outputs, states = rnn.static_rnn(rnn_cell, x, dtype=tf.float32)
+    return tf.matmul(outputs[-1], weights['out']) + biases['out']
+
+pred = LSTM(x, weights, biases)
+
+```
+
+### Comparision across CNN, RNN, LSTM
 
 ### Conclusion
 Built Model using tensorflow and deployed and debugged using jupyter notebook. I have achieved average accuracy as I used only CNN here, but the accuracy of the model and complexity of the model is increased when I used RNN's, LSTM's.
