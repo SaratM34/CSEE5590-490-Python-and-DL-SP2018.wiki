@@ -69,15 +69,15 @@
 
 ### Text Classification using RNN
 
-![]()
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%203/Documentation/rnnblock.PNG)
 
-![]()
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%203/Documentation/rnnacc.PNG)
 
 ### Text Classification using LSTM
 
-![]()
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%203/Documentation/lstm%20block.PNG)
 
-![]()
+![](https://github.com/SaratM34/CSEE5590-490-Python-and-DL-SP2018/blob/master/Deep%20Learning%20Lab%203/Documentation/lstmacc.PNG)
 
 ### Evaluation and Discussion
 
