@@ -139,6 +139,21 @@ def model_train(x_batch, y_batch):
 ### Text Classification with RNN
 
 ```python
+
+from __future__ import print_function
+
+import numpy as np
+import tensorflow as tf
+from tensorflow.contrib import rnn
+import random
+import collections
+import time
+
+start_time = time.time()
+
+```
+
+```python
 def RNN(x, weights, biases):
     # reshape to [1, n_input]
     x = tf.reshape(x, [-1, n_input])
